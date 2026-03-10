@@ -164,19 +164,14 @@ if (val < 5) {
   Fornito il seguente oggetto, scrivi del codice per aggiungere una proprietà "city", il cui valore sarà "Toronto".
 */
 
-// const me = {
-//   name: "John",
-//   lastName: "Doe",
-//   // skills: ["javascript", "html", "css"],
-// };
-
-/* SCRIVI QUI LA TUA RISPOSTA */
 const me = {
   name: "John",
   lastName: "Doe",
   skills: ["javascript", "html", "css"],
-  city: "Toronto",
 };
+
+/* SCRIVI QUI LA TUA RISPOSTA */
+me.city = "Toronto";
 console.log(me);
 
 /* ESERCIZIO 12
@@ -192,16 +187,16 @@ console.log(me);
 */
 
 /* SCRIVI QUI LA TUA RISPOSTA */
-delete me.skills[2];
-console.log;
+me.skills.pop();
+console.log(me);
 
 /* ESERCIZIO 14
   Scrivi del codice per creare un array inizialmente vuoto. Riempilo successivamente con i numeri da 1 a 10.
 */
 
 /* SCRIVI QUI LA TUA RISPOSTA */
-let array;
-array = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+const array = [];
+array.push(1, 2, 3, 4, 5, 6, 7, 8, 9, 10);
 console.log(array);
 
 /* ESERCIZIO 15
